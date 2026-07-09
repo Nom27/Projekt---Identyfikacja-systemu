@@ -1,0 +1,124 @@
+
+/////////////////Jak ustawic w simulinku/////////////////////
+
+Do wszystkiego bez Kalmana:
+Parametr b2o należy ustawić w pozycję ’skokowe zmiany parametru’
+
+Do Kalmana:
+Parametr b2o należy ustawić w pozycję ’błądzenie losowe parametru’
+
+/////////////////Jak ustawić Init_ARMAX/////////////////////
+
+
+
+/////////////////identRLS////////////////////////
+close all; clear all; clc;
+
+global Tp tend Td c1o
+Tp = 0.1;       % okres probkowania  {0.1, 0.2}
+tend = 1000;    % horyzont symulacji {1000, 1500}
+Td = 1500;      % czas zmiany parametru obiektu {1500, 500}
+c1o = 0;     % wielomian C(q) {0.00:LS, 0.99:IV}
+
+global P_LS slad
+p_LS_0 = 0*ones(3, 1);
+rho = 10;
+P_LS = rho*eye(3); % P(0) = rho*I
+
+slad=0;
+
+global xt % Do metody RIV
+xt = [0; 0];
+
+% global n1 n2  % Do metody adaptacyjnej
+% n1=500/Tp;
+% n2=1000/Tp;
+/////////////////identRIV////////////////////////
+close all; clear all; clc;
+
+global Tp tend Td c1o
+Tp = 0.1;       % okres probkowania  {0.1, 0.2}
+tend = 1000;    % horyzont symulacji {1000, 1500}
+Td = 1500;      % czas zmiany parametru obiektu {1500, 500}
+c1o = 0.7;     % wielomian C(q) {0.00:LS, 0.99:IV}
+
+global P_LS slad
+p_LS_0 = 0*ones(3, 1);
+rho = 10;
+P_LS = rho*eye(3); % P(0) = rho*I
+
+slad=0;
+
+global xt % Do metody RIV
+xt = [0; 0];
+
+% global n1 n2  % Do metody adaptacyjnej
+% n1=500/Tp;
+% n2=1000/Tp;
+/////////////////AdaptRLS////////////////////////
+close all; clear all; clc;
+
+global Tp tend Td c1o
+Tp = 0.1;       % okres probkowania  {0.1, 0.2}
+tend = 1500;    % horyzont symulacji {1000, 1500}
+Td = 500;      % czas zmiany parametru obiektu {1500, 500}
+c1o = 0;     % wielomian C(q) {0.00:LS, 0.99:IV}
+
+global P_LS slad
+p_LS_0 = 0*ones(3, 1);
+rho = 10;
+P_LS = rho*eye(3); % P(0) = rho*I
+
+slad=0;
+
+global xt % Do metody RIV
+xt = [0; 0];
+
+global n1 n2  % Do metody adaptacyjnej
+n1=500/Tp;
+n2=1000/Tp;
+/////////////////AdaptRIV////////////////////////
+close all; clear all; clc;
+
+global Tp tend Td c1o
+Tp = 0.1;       % okres probkowania  {0.1, 0.2}
+tend = 1500;    % horyzont symulacji {1000, 1500}
+Td = 500;      % czas zmiany parametru obiektu {1500, 500}
+c1o = 0.7;     % wielomian C(q) {0.00:LS, 0.99:IV}
+
+global P_LS slad
+p_LS_0 = 0*ones(3, 1);
+rho = 10;
+P_LS = rho*eye(3); % P(0) = rho*I
+
+slad=0;
+
+global xt % Do metody RIV
+xt = [0; 0];
+
+global n1 n2  % Do metody adaptacyjnej
+n1=500/Tp;
+n2=1000/Tp;
+
+////////////////////////identKalman////////////////////////////////
+close all; clear all; clc;
+
+global Tp tend Td c1o
+Tp = 0.1;       % okres probkowania  {0.1, 0.2}
+tend = 1500;    % horyzont symulacji {1000, 1500}
+Td = 500;      % czas zmiany parametru obiektu {1500, 500}
+c1o = 0.7;     % wielomian C(q) {0.00:LS, 0.99:IV}
+
+global P_LS slad
+p_LS_0 = 0*ones(3, 1);
+rho = 10;
+P_LS = rho*eye(3); % P(0) = rho*I
+
+slad=0;
+
+global xt % Do metody RIV
+xt = [0; 0];
+
+global n1 n2  % Do metody adaptacyjnej
+n1=500/Tp;
+n2=1000/Tp;
